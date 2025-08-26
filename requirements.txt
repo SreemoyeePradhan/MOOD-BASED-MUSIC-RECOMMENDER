@@ -1,0 +1,8 @@
+streamlit
+numpy
+pillow
+opencv-python-headless
+fer
+tensorflow
+google-api-python-client
+spotipy
